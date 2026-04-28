@@ -73,15 +73,15 @@ export default function LandingPage() {
       ]}
       mediaItems={[
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/view-luxurious-hotel-interior-space_23-2150683467.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/view-luxurious-hotel-interior-space_23-2150683467.jpg?_wi=1",
           imageAlt: "Luxury office",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-aerial-view-beach-sea-with-coconut-palm-tree_74190-2204.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-aerial-view-beach-sea-with-coconut-palm-tree_74190-2204.jpg?_wi=1",
           imageAlt: "Beach resort",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/front-view-woman-working-as-travel-agent_23-2150433364.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/front-view-woman-working-as-travel-agent_23-2150433364.jpg?_wi=1",
           imageAlt: "Travel visa",
         },
       ]}
@@ -104,7 +104,7 @@ export default function LandingPage() {
           phoneTwo: {
             imageSrc: "http://img.b2bpic.net/free-photo/visa-application-form-laptop_23-2149117780.jpg",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/view-luxurious-hotel-interior-space_23-2150683467.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/view-luxurious-hotel-interior-space_23-2150683467.jpg?_wi=2",
           imageAlt: "passport visa stamps",
         },
         {
@@ -116,7 +116,7 @@ export default function LandingPage() {
           phoneTwo: {
             imageSrc: "http://img.b2bpic.net/free-photo/man-woman-students-together_23-2147657194.jpg",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-aerial-view-beach-sea-with-coconut-palm-tree_74190-2204.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-aerial-view-beach-sea-with-coconut-palm-tree_74190-2204.jpg?_wi=2",
           imageAlt: "passport visa stamps",
         },
         {
@@ -128,7 +128,7 @@ export default function LandingPage() {
           phoneTwo: {
             imageSrc: "http://img.b2bpic.net/free-photo/back-view-traveller-walking-down-bridge_23-2148588541.jpg",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/front-view-woman-working-as-travel-agent_23-2150433364.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/front-view-woman-working-as-travel-agent_23-2150433364.jpg?_wi=2",
           imageAlt: "passport visa stamps",
         },
         {
@@ -140,7 +140,7 @@ export default function LandingPage() {
           phoneTwo: {
             imageSrc: "http://img.b2bpic.net/free-photo/travel-agent-offering-trip-planning-clients_23-2149079444.jpg",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/skilled-leader-meeting-strategizing-with-stakeholders-discuss-ideas_482257-118713.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/skilled-leader-meeting-strategizing-with-stakeholders-discuss-ideas_482257-118713.jpg?_wi=1",
           imageAlt: "passport visa stamps",
         },
       ]}
@@ -158,7 +158,7 @@ export default function LandingPage() {
       description="At Vertex Travel & Tour, we make international travel simple, secure, and successful."
       subdescription="Trusted service, fast processing, and high success rates."
       icon={Shield}
-      imageSrc="http://img.b2bpic.net/free-photo/skilled-leader-meeting-strategizing-with-stakeholders-discuss-ideas_482257-118713.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/skilled-leader-meeting-strategizing-with-stakeholders-discuss-ideas_482257-118713.jpg?_wi=2"
       mediaAnimation="slide-up"
     />
   </div>
